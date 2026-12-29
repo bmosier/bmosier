@@ -22,6 +22,12 @@ I focus on deterministic control planes, zero-trust operational boundaries, and 
 | **[virtual-agent-rasa](https://github.com/bmosier/virtual-agent-rasa)** | Deterministic NLU virtual agent over live infrastructure telemetry with PostgreSQL tracker store and strict read-only / request-only safety boundaries | Rasa OSS · Python · PostgreSQL · Docker |
 | **[agent-task-queue](https://github.com/bmosier/agent-task-queue)** | Headless `systemd`-supervised task queue and worker harness for autonomous coding agents with rate-limit classification, session resume, and live job observability | Bash · Python · `systemd` · Hatchet |
 
+#### Systems & Low-Level Tooling
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[virt-probe](https://github.com/bmosier/virt-probe)** | Zero-dependency guest-side VM and container detector combining microarchitectural timing (`cpuid`/`mfence`/`rdtsc`), CPUID/ACPI/PCI introspection, and kernel namespace invariants | C11 · Linux · macOS · Windows |
+
 ---
 
 #### How I Build
@@ -33,4 +39,4 @@ I focus on deterministic control planes, zero-trust operational boundaries, and 
 
 ---
 
-**Core Stack:** Python · PowerShell 7 · Bash · Azure (Functions, Durable Functions, Event Hubs, Key Vault, Bicep) · Entra ID · Okta · PostgreSQL / `pgvector` · FastAPI · Rasa OSS · Hatchet · NATS · Docker · `systemd` · GitHub Actions
+**Core Stack:** Python · PowerShell 7 · Bash · C11 · Azure (Functions, Durable Functions, Event Hubs, Key Vault, Bicep) · Entra ID · Okta · PostgreSQL / `pgvector` · FastAPI · Rasa OSS · Hatchet · NATS · Docker · `systemd` · GitHub Actions
